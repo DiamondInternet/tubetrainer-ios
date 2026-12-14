@@ -1,0 +1,26 @@
+{
+ "trackId": 6810706343,
+ "trackName": "TubeTrainer",
+ "version": "1.2",
+ "minimumOsVersion": "18.0",
+ "genres": [
+  "Health & Fitness"
+ ],
+ "releaseDate": "2026-09-15T07:00:00Z",
+ "trackViewUrl": "https://apps.apple.com/gb/app/tubetrainer/id6810706343?uo=4",
+ "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/87/62/27876201-2d72-a99b-2553-8a6e8df7098c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+ "screenshotUrls": [
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/0d/87/db0d879e-3c6c-c979-af02-b1de32c0af6d/01-today.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/dc/d5/ecdcd5d7-fee2-ef18-44e1-5abd652562d5/02-active-coach.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/7e/98/927e9802-8350-fb88-f5e3-a061296d5b16/04-rest-timer.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/45/b7/cd45b705-6e45-fb4e-1999-69d43e2dac7d/03-logged-sets.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b1/4d/ac/b14dacff-9d85-05c7-e590-f3b0b39a43ef/05-records.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/0c/90/190c90fa-aefb-164d-a46d-62927707ddf7/06-active-empty.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/30/36/9030367a-bcb2-cc9f-2111-4a46019c5cce/07-library.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/52/bc/4152bc5a-3f65-65ab-8eee-dcd06b44c3d5/08-history.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/96/72/6e967269-f61a-b4b5-e8b8-912b1bccf21c/09-you.png/320x480bb.jpg"
+ ],
+ "ipadScreenshotUrls": [],
+ "formattedPrice": "Free",
+ "userRatingCount": 2
+}
