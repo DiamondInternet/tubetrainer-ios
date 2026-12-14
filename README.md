@@ -6,7 +6,12 @@
 
 <p align="center"><a href="https://apps.apple.com/app/id6810706343"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" height="60"></a></p>
 
-<p align="center">⭐ <b>Help others find this page: star this repo.</b> GitHub ranks search results by stars, so every star puts this app in front of the next person looking for it. One click, and the best way to support an independent app.</p>
+<br>
+
+<h2 align="center">⭐ Star this repo to help others find it ⭐</h2>
+<p align="center">GitHub ranks search results by stars, so every star puts this app in front of the next person searching for it.<br>One click, and the best way to support an independent app.</p>
+
+<br>
 
 <p align="center"><a href="https://tubetrainer.app">Website</a> · <a href="https://apps.apple.com/app/id6810706343">App Store</a> · <a href="https://tubetrainer.app/support">Support</a></p>
 
